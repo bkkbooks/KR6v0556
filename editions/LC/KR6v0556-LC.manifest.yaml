@@ -1,0 +1,788 @@
+canonical_identifier: bkk:krp/KR6v0556/LC/v1
+canonical_location: https://kanripo.org/bkk/KR6v0556/LC/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 歷朝藏經略考及新編漢文大藏經目錄
+  identifiers:
+    krp: KR6v0556
+    cbeta: LC06n0006
+    cbeta_old_id: LC06n0006
+    authorityid: CA0008262
+    json_key: LC0006
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/LC/LC06/LC06n0006.xml
+    old_id: LC06n0006
+  edition:
+    short: LC
+assets:
+  parts:
+  - {seq: 1, filename: KR6v0556_001-LC.yaml, hash: 'sha256:0bcbd2486e32af8dde2d9ae2807604282911323326e5e2210b34eadb571967d6'}
+  - {seq: 2, filename: KR6v0556_002-LC.yaml, hash: 'sha256:f8801ebda8c77c3bb130cfd25103aeb60b1f992c3d4318a457e90dadb1bddac8'}
+  - {seq: 3, filename: KR6v0556_003-LC.yaml, hash: 'sha256:7d47e75d78eef9ad09f472c29ee1999dab694554fd9a4bf2535e2501db28f2a2'}
+  - {seq: 4, filename: KR6v0556_004-LC.yaml, hash: 'sha256:a774ac68fcead0602b25156a263f820c81e5dd8ae29c0c6fcf59c889e036c3dd'}
+  - {seq: 5, filename: KR6v0556_005-LC.yaml, hash: 'sha256:65d4ea98ba15ea57b1f642ac2f19d5a337d97a3d05607bbc3caac750995db77b'}
+  - {seq: 6, filename: KR6v0556_006-LC.yaml, hash: 'sha256:94b0c211a207baf1504bc838d38d891bbf9330a05f62adca6948137c78cd1bd7'}
+  - {seq: 7, filename: KR6v0556_007-LC.yaml, hash: 'sha256:ec7e48efb22dc3c8f79e0d20e767e1e309d535f326a3091cb3c78af3c6629954'}
+  - {seq: 8, filename: KR6v0556_008-LC.yaml, hash: 'sha256:9e09ea39989a12f8d351a09ba4486ab303b22dd5d691499a92d854b1817fdac2'}
+  - {seq: 9, filename: KR6v0556_009-LC.yaml, hash: 'sha256:e234f1cf5882a2299274a80383dac19a29f044895aec7524759fa48b2003d4da'}
+  - {seq: 10, filename: KR6v0556_010-LC.yaml, hash: 'sha256:54eb2854193ff2bda2e3e91d9bd04efc183e007ec7e38b30a2dc6b1fa53bcbc5'}
+  - {seq: 11, filename: KR6v0556_011-LC.yaml, hash: 'sha256:2287c7afa452d231a7da5af37fef76d12c489138889b3cdf17806ff2064843e3'}
+  - {seq: 12, filename: KR6v0556_012-LC.yaml, hash: 'sha256:9c0cc3005ca4c1821aa20c918724b06d87ba4d6b6f4c8e088c72dff5b8aa6070'}
+  - {seq: 13, filename: KR6v0556_013-LC.yaml, hash: 'sha256:ab4a2a50e67719eb80a8f02fd4d41398f3503943025561a5376c0ac2076e8711'}
+  - {seq: 14, filename: KR6v0556_014-LC.yaml, hash: 'sha256:3976bffa34efb6ea2be78f3703efc223723e0b2c606c5e74b9a26d04c942bc2a'}
+  - {seq: 15, filename: KR6v0556_015-LC.yaml, hash: 'sha256:0bbb444271cba362c6e8bf26bf01a5d31db1f5d7f72f731a2b71c00c1adb9ce8'}
+  - {seq: 16, filename: KR6v0556_016-LC.yaml, hash: 'sha256:452905dfcaecbe3becc9406eb5c02a73e07442df9c58f335825217f48b6dd210'}
+  - {seq: 17, filename: KR6v0556_017-LC.yaml, hash: 'sha256:72b50a42a684dc038fe141ba3d695f4b740c0ea7aeb1f18468f831ab66fde41a'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6v0556_001-LC.markers.yaml, hash: 'sha256:c448847c60c74ce86d3b20eadde3ec8df911466fc42534ce856b84309eda854d'}
+  - {seq: 2, role: markers, filename: assets/KR6v0556_002-LC.markers.yaml, hash: 'sha256:4367f7e2484118d9eb32a75c0006858329505b33220d67062481e241d15fb643'}
+  - {seq: 3, role: markers, filename: assets/KR6v0556_003-LC.markers.yaml, hash: 'sha256:03a4937e19d907e04a7b7ef15624b3673aa142a575536998dec9aa005320ec09'}
+  - {seq: 4, role: markers, filename: assets/KR6v0556_004-LC.markers.yaml, hash: 'sha256:de073fb4fbe153553aabed3805685439f21278531b022aa0cb8ea4901f055445'}
+  - {seq: 5, role: markers, filename: assets/KR6v0556_005-LC.markers.yaml, hash: 'sha256:e73b610ba27d0165f8f99d8360438eede4399a10e36dfdadb2e70dd5624cb72d'}
+  - {seq: 6, role: markers, filename: assets/KR6v0556_006-LC.markers.yaml, hash: 'sha256:b82ab97456c0978a9763d15eb83146dac721f686e225b08c557d868e565a8745'}
+  - {seq: 7, role: markers, filename: assets/KR6v0556_007-LC.markers.yaml, hash: 'sha256:2af8671ca9d52bd9fabab000c67cd50dfae1896cc64bd6adb359064b7c2487b1'}
+  - {seq: 8, role: markers, filename: assets/KR6v0556_008-LC.markers.yaml, hash: 'sha256:72e2016b29e935048470e04289559dc1d5219f4547c9f9b32ae7a72e60f98d10'}
+  - {seq: 9, role: markers, filename: assets/KR6v0556_009-LC.markers.yaml, hash: 'sha256:45babf335a4542823e5a051bc60db8cdfdf09ea2df69c78c495dd542609d962e'}
+  - {seq: 10, role: markers, filename: assets/KR6v0556_010-LC.markers.yaml, hash: 'sha256:61eab1c93e4c467cb3db85146b637b35a0e7494db202cf18f36a76348c3d6cd2'}
+  - {seq: 11, role: markers, filename: assets/KR6v0556_011-LC.markers.yaml, hash: 'sha256:2ccbad04a7cdafce325dde603790c26ef958f1ae67267f1806e4eeacca8b95fb'}
+  - {seq: 12, role: markers, filename: assets/KR6v0556_012-LC.markers.yaml, hash: 'sha256:56d4a636fa7c36c79b7530115d8f96d808a4ec106beb61d5cc5113e72d878682'}
+  - {seq: 13, role: markers, filename: assets/KR6v0556_013-LC.markers.yaml, hash: 'sha256:c053de0ab7588af2ed8921058fc34b38bd6acd26823e39a99d342e8f8058ec61'}
+  - {seq: 14, role: markers, filename: assets/KR6v0556_014-LC.markers.yaml, hash: 'sha256:b4d50c2b2b29382fac483a239081ddc2b59b232716c5a7b03d8f0ccc92a3208e'}
+  - {seq: 15, role: markers, filename: assets/KR6v0556_015-LC.markers.yaml, hash: 'sha256:400260949993abada09544fb6f715859ae6ee24d09a36c1fe9029e3036397589'}
+  - {seq: 16, role: markers, filename: assets/KR6v0556_016-LC.markers.yaml, hash: 'sha256:31262347f4790c1b0d7a0323d20103a80b46cfacd957278b92b9d1948634d3d1'}
+  - {seq: 17, role: markers, filename: assets/KR6v0556_017-LC.markers.yaml, hash: 'sha256:efc72a7b59f27101c9fcb6c5a408faea42633d6cd03a39b64111c303606a5afd'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6v0556_LC_001-juan-start
+    span:
+    - body
+    - 0
+    - 2053
+  label: ''
+  type: juan
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0556_LC_001-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 宋刻蜀版藏經
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0556_LC_002-juan-start
+    span:
+    - body
+    - 0
+    - 2353
+  label: ''
+  type: juan
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0556_LC_002-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 契丹大藏經略考
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0556_LC_003-juan-start
+    span:
+    - body
+    - 0
+    - 2097
+  label: ''
+  type: juan
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0556_LC_003-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 金刻藏經
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0556_LC_004-juan-start
+    span:
+    - body
+    - 0
+    - 2580
+  label: ''
+  type: juan
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0556_LC_004-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 福州版藏經
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6v0556_LC_005-juan-start
+    span:
+    - body
+    - 0
+    - 2239
+  label: ''
+  type: juan
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6v0556_LC_005-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 思溪版藏經
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6v0556_LC_006-juan-start
+    span:
+    - body
+    - 0
+    - 2473
+  label: ''
+  type: juan
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6v0556_LC_006-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 磧砂版藏經
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6v0556_LC_007-juan-start
+    span:
+    - body
+    - 0
+    - 1555
+  label: ''
+  type: juan
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6v0556_LC_007-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 元刻普寧寺版藏經
+  type: mulu
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR6v0556_LC_008-juan-start
+    span:
+    - body
+    - 0
+    - 1251
+  label: ''
+  type: juan
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR6v0556_LC_008-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 明初刻南藏
+  type: mulu
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6v0556_LC_009-juan-start
+    span:
+    - body
+    - 0
+    - 1079
+  label: ''
+  type: juan
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6v0556_LC_009-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 明再刻南藏
+  type: mulu
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6v0556_LC_010-juan-start
+    span:
+    - body
+    - 0
+    - 1992
+  label: ''
+  type: juan
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6v0556_LC_010-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 明刻徑山方冊本藏經
+  type: mulu
+  level: 1
+- ref:
+    seq: 11
+    marker_id: KR6v0556_LC_011-juan-start
+    span:
+    - body
+    - 0
+    - 907
+  label: ''
+  type: juan
+  level: 1
+- ref:
+    seq: 11
+    marker_id: KR6v0556_LC_011-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 清刻藏經
+  type: mulu
+  level: 1
+- ref:
+    seq: 12
+    marker_id: KR6v0556_LC_012-juan-start
+    span:
+    - body
+    - 0
+    - 6863
+  label: ''
+  type: juan
+  level: 1
+- ref:
+    seq: 12
+    marker_id: KR6v0556_LC_012-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 新編漢文大藏經目錄
+  type: mulu
+  level: 1
+- ref:
+    seq: 12
+    marker_id: KR6v0556_LC_012-mulu-2
+    span:
+    - body
+    - 9
+    - 9
+  label: 談新編漢文大藏經目錄譯本部分的編次
+  type: mulu
+  level: 1
+- ref:
+    seq: 12
+    marker_id: KR6v0556_LC_012-mulu-3
+    span:
+    - body
+    - 3670
+    - 3670
+  label: 有關大乘經分類部分的補充說明
+  type: mulu
+  level: 1
+- ref:
+    seq: 12
+    marker_id: KR6v0556_LC_012-mulu-4
+    span:
+    - body
+    - 5571
+    - 5571
+  label: 新編漢文大藏經目錄說明
+  type: mulu
+  level: 1
+- ref:
+    seq: 13
+    marker_id: KR6v0556_LC_013-juan-start
+    span:
+    - body
+    - 0
+    - 21914
+  label: ''
+  type: juan
+  level: 1
+- ref:
+    seq: 13
+    marker_id: KR6v0556_LC_013-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 新編漢文大藏經目錄
+  type: mulu
+  level: 1
+- ref:
+    seq: 13
+    marker_id: KR6v0556_LC_013-mulu-2
+    span:
+    - body
+    - 9
+    - 9
+  label: 經藏
+  type: mulu
+  level: 1
+- ref:
+    seq: 13
+    marker_id: KR6v0556_LC_013-mulu-3
+    span:
+    - body
+    - 20
+    - 20
+  label: 寶積部
+  type: mulu
+  level: 1
+- ref:
+    seq: 13
+    marker_id: KR6v0556_LC_013-mulu-4
+    span:
+    - body
+    - 8541
+    - 8541
+  label: 般若部
+  type: mulu
+  level: 1
+- ref:
+    seq: 13
+    marker_id: KR6v0556_LC_013-mulu-5
+    span:
+    - body
+    - 10982
+    - 10982
+  label: 華嚴部
+  type: mulu
+  level: 1
+- ref:
+    seq: 13
+    marker_id: KR6v0556_LC_013-mulu-6
+    span:
+    - body
+    - 13019
+    - 13019
+  label: 涅槃部
+  type: mulu
+  level: 1
+- ref:
+    seq: 13
+    marker_id: KR6v0556_LC_013-mulu-7
+    span:
+    - body
+    - 13913
+    - 13913
+  label: 阿含部
+  type: mulu
+  level: 1
+- ref:
+    seq: 14
+    marker_id: KR6v0556_LC_014-juan-start
+    span:
+    - body
+    - 0
+    - 5556
+  label: ''
+  type: juan
+  level: 1
+- ref:
+    seq: 14
+    marker_id: KR6v0556_LC_014-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 律藏
+  type: mulu
+  level: 1
+- ref:
+    seq: 14
+    marker_id: KR6v0556_LC_014-mulu-2
+    span:
+    - body
+    - 10
+    - 10
+  label: 律部
+  type: mulu
+  level: 1
+- ref:
+    seq: 15
+    marker_id: KR6v0556_LC_015-juan-start
+    span:
+    - body
+    - 0
+    - 6651
+  label: ''
+  type: juan
+  level: 1
+- ref:
+    seq: 15
+    marker_id: KR6v0556_LC_015-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 論藏
+  type: mulu
+  level: 1
+- ref:
+    seq: 15
+    marker_id: KR6v0556_LC_015-mulu-2
+    span:
+    - body
+    - 12
+    - 12
+  label: 釋經論部
+  type: mulu
+  level: 1
+- ref:
+    seq: 15
+    marker_id: KR6v0556_LC_015-mulu-3
+    span:
+    - body
+    - 1064
+    - 1064
+  label: 宗經論部
+  type: mulu
+  level: 1
+- ref:
+    seq: 15
+    marker_id: KR6v0556_LC_015-mulu-4
+    span:
+    - body
+    - 6143
+    - 6143
+  label: 附疑偽目
+  type: mulu
+  level: 1
+- ref:
+    seq: 16
+    marker_id: KR6v0556_LC_016-juan-start
+    span:
+    - body
+    - 0
+    - 11860
+  label: ''
+  type: juan
+  level: 1
+- ref:
+    seq: 16
+    marker_id: KR6v0556_LC_016-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 密藏
+  type: mulu
+  level: 1
+- ref:
+    seq: 16
+    marker_id: KR6v0556_LC_016-mulu-2
+    span:
+    - body
+    - 11
+    - 11
+  label: 金剛頂部
+  type: mulu
+  level: 1
+- ref:
+    seq: 16
+    marker_id: KR6v0556_LC_016-mulu-3
+    span:
+    - body
+    - 2383
+    - 2383
+  label: 胎藏部
+  type: mulu
+  level: 1
+- ref:
+    seq: 16
+    marker_id: KR6v0556_LC_016-mulu-4
+    span:
+    - body
+    - 2499
+    - 2499
+  label: 囌悉地部
+  type: mulu
+  level: 1
+- ref:
+    seq: 16
+    marker_id: KR6v0556_LC_016-mulu-5
+    span:
+    - body
+    - 2637
+    - 2637
+  label: 雜咒部
+  type: mulu
+  level: 1
+- ref:
+    seq: 16
+    marker_id: KR6v0556_LC_016-mulu-6
+    span:
+    - body
+    - 11655
+    - 11655
+  label: 附疑偽目
+  type: mulu
+  level: 1
+- ref:
+    seq: 17
+    marker_id: KR6v0556_LC_017-juan-start
+    span:
+    - body
+    - 0
+    - 12065
+  label: ''
+  type: juan
+  level: 1
+- ref:
+    seq: 17
+    marker_id: KR6v0556_LC_017-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 撰述
+  type: mulu
+  level: 1
+- ref:
+    seq: 17
+    marker_id: KR6v0556_LC_017-mulu-2
+    span:
+    - body
+    - 12
+    - 12
+  label: 章疏部
+  type: mulu
+  level: 1
+- ref:
+    seq: 17
+    marker_id: KR6v0556_LC_017-mulu-3
+    span:
+    - body
+    - 22
+    - 22
+  label: 經疏
+  type: mulu
+  level: 1
+- ref:
+    seq: 17
+    marker_id: KR6v0556_LC_017-mulu-4
+    span:
+    - body
+    - 2679
+    - 2679
+  label: 律疏
+  type: mulu
+  level: 1
+- ref:
+    seq: 17
+    marker_id: KR6v0556_LC_017-mulu-5
+    span:
+    - body
+    - 3184
+    - 3184
+  label: 論疏
+  type: mulu
+  level: 1
+- ref:
+    seq: 17
+    marker_id: KR6v0556_LC_017-mulu-6
+    span:
+    - body
+    - 4649
+    - 4649
+  label: 密教經軌疏
+  type: mulu
+  level: 1
+- ref:
+    seq: 17
+    marker_id: KR6v0556_LC_017-mulu-7
+    span:
+    - body
+    - 4991
+    - 4991
+  label: 義章
+  type: mulu
+  level: 1
+- ref:
+    seq: 17
+    marker_id: KR6v0556_LC_017-mulu-8
+    span:
+    - body
+    - 5410
+    - 5410
+  label: 論著部
+  type: mulu
+  level: 1
+- ref:
+    seq: 17
+    marker_id: KR6v0556_LC_017-mulu-9
+    span:
+    - body
+    - 5421
+    - 5421
+  label: 三論宗
+  type: mulu
+  level: 1
+- ref:
+    seq: 17
+    marker_id: KR6v0556_LC_017-mulu-10
+    span:
+    - body
+    - 5550
+    - 5550
+  label: 天台宗
+  type: mulu
+  level: 1
+- ref:
+    seq: 17
+    marker_id: KR6v0556_LC_017-mulu-11
+    span:
+    - body
+    - 6112
+    - 6112
+  label: 慈恩宗
+  type: mulu
+  level: 1
+- ref:
+    seq: 17
+    marker_id: KR6v0556_LC_017-mulu-12
+    span:
+    - body
+    - 6171
+    - 6171
+  label: 賢首宗
+  type: mulu
+  level: 1
+- ref:
+    seq: 17
+    marker_id: KR6v0556_LC_017-mulu-13
+    span:
+    - body
+    - 6636
+    - 6636
+  label: 律宗
+  type: mulu
+  level: 1
+- ref:
+    seq: 17
+    marker_id: KR6v0556_LC_017-mulu-14
+    span:
+    - body
+    - 7010
+    - 7010
+  label: 禪宗
+  type: mulu
+  level: 1
+- ref:
+    seq: 17
+    marker_id: KR6v0556_LC_017-mulu-15
+    span:
+    - body
+    - 7661
+    - 7661
+  label: 淨土教
+  type: mulu
+  level: 1
+- ref:
+    seq: 17
+    marker_id: KR6v0556_LC_017-mulu-16
+    span:
+    - body
+    - 8022
+    - 8022
+  label: 三階教
+  type: mulu
+  level: 1
+- ref:
+    seq: 17
+    marker_id: KR6v0556_LC_017-mulu-17
+    span:
+    - body
+    - 8102
+    - 8102
+  label: 語錄部
+  type: mulu
+  level: 1
+- ref:
+    seq: 17
+    marker_id: KR6v0556_LC_017-mulu-18
+    span:
+    - body
+    - 8580
+    - 8580
+  label: 纂集部
+  type: mulu
+  level: 1
+- ref:
+    seq: 17
+    marker_id: KR6v0556_LC_017-mulu-19
+    span:
+    - body
+    - 9092
+    - 9092
+  label: 史傳部
+  type: mulu
+  level: 1
+- ref:
+    seq: 17
+    marker_id: KR6v0556_LC_017-mulu-20
+    span:
+    - body
+    - 10519
+    - 10519
+  label: 音義部
+  type: mulu
+  level: 1
+- ref:
+    seq: 17
+    marker_id: KR6v0556_LC_017-mulu-21
+    span:
+    - body
+    - 10875
+    - 10875
+  label: 目錄部
+  type: mulu
+  level: 1
+- ref:
+    seq: 17
+    marker_id: KR6v0556_LC_017-mulu-22
+    span:
+    - body
+    - 11438
+    - 11438
+  label: 雜撰部
+  type: mulu
+  level: 1
+hash: sha256:c930760188162f4226106c7ddf7589c3b06d8271b25f20abded38e9dc40f816a
